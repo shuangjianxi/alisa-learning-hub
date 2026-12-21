@@ -312,7 +312,7 @@ useSeoMeta({
               </div>
             </div>
 
-            <div class="mini-qr-card w-full box-border mb-3 flex sm:hidden">
+            <div v-if="false" class="mini-qr-card w-full box-border mb-3 flex sm:hidden">
               <NuxtImg
                 src="/imgs/mini.png"
                 :alt="$t('mini_program')"
@@ -515,7 +515,7 @@ useSeoMeta({
             </div>
 
             <!-- ── 小程序码 — 独立卡片（不再混入 CTA 按钮旁） ── -->
-            <div class="mini-qr-card w-full box-border flex">
+            <div v-if="false" class="mini-qr-card w-full box-border flex">
               <NuxtImg
                 src="/imgs/mini.png"
                 :alt="$t('mini_program')"
