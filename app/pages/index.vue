@@ -156,7 +156,7 @@ let mobileMenuOpen = $ref(false)
 
 useSeoMeta({
   title: () => 'TypeWords',
-  ogUrl: 'https://typewords.cc/',
+  ogUrl: 'https://alisa-learning-hub.vercel.app/',
 })
 </script>
 
@@ -195,7 +195,7 @@ useSeoMeta({
           >
         </nav>
         <!-- Actions -->
-        <div class="ml-auto flex items-center gap-2 text-[var(--hw-text-2)]">
+        <div v-if="false" class="ml-auto flex items-center gap-2 text-[var(--hw-text-2)]">
           <!-- GitHub -->
           <a
             class="flex center gap-1 text-[var(--hw-text-2)] no-underline"
@@ -243,7 +243,7 @@ useSeoMeta({
           <!-- ── Left: 文字区 ── -->
           <div class="flex-1 text-center lg:text-left">
             <!-- Social proof badge -->
-            <div class="flex justify-center lg:justify-start mb-5">
+            <div v-if="false" class="flex justify-center lg:justify-start mb-5">
               <a
                 :href="GITHUB"
                 target="_blank"
@@ -361,7 +361,7 @@ useSeoMeta({
             </div>
 
             <!-- 网站地址 -->
-            <div class="flex justify-center lg:justify-start mt-4">
+            <div v-if="false" class="flex justify-center lg:justify-start mt-4">
               <a
                 :href="Origin"
                 target="_blank"
