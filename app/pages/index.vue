@@ -156,7 +156,7 @@ let mobileMenuOpen = $ref(false)
 
 useSeoMeta({
   title: () => 'TypeWords',
-  ogUrl: 'https://alisa-learning-hub.vercel.app/',
+  ogUrl: 'https://typewords.cc/',
 })
 </script>
 
